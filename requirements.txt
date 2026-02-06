@@ -1,0 +1,13 @@
+# Streamlit Dashboard Dependencies
+streamlit>=1.28.0
+
+# NLP
+spacy>=3.5.0
+nltk>=3.8.0
+
+# Data handling
+pandas>=1.5.0
+
+# Note: After installing, run:
+#   python3 -m spacy download en_core_web_sm
+#   python3 -c "import nltk; nltk.download('vader_lexicon')"
